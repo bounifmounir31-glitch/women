@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Women - الجمال الطبيعي في أنقى صوره</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- شريط التنقل العلوي -->
+    <nav class="top-navbar">
+        <div class="nav-container">
+            <div class="nav-contact">
+                <span><i class="fas fa-phone"></i> +212 793267572</span>
+                <span><i class="fas fa-envelope"></i> bounifmounir31@gmail.com</span>
+            </div>
+            <div class="nav-social">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-tiktok"></i></a>
+                <a href="#"><i class="fab fa-whatsapp"></i></a>
+            </div>
+            <div class="language-switcher">
+                <button class="lang-btn active" data-lang="ar">العربية</button>
+                <button class="lang-btn" data-lang="fr">Français</button>
+                <button class="lang-btn" data-lang="en">English</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- الهيدر الرئيسي -->
+    <header class="main-header">
+        <div class="header-container">
+            <!-- الشعار -->
+            <div class="logo-section">
+                <div class="logo">
+                    <div class="logo-icon">
+                        <div class="logo-flower"></div>
+                        <div class="logo-sparkle"></div>
+                    </div>
+                    <span class="logo-text">Women</span>
+                </div>
+            </div>
+
+            <!-- قائمة التنقل -->
+            <nav class="main-nav">
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link active" data-i18n="home">الرئيسية</a></li>
+                    <li><a href="#products" class="nav-link" data-i18n="products">منتجاتنا</a></li>
+                    <li><a href="#about" class="nav-link" data-i18n="about">من نحن</a></li>
+                    <li><a href="#blog" class="nav-link" data-i18n="blog">النصائح</a></li>
+                    <li><a href="#partnership" class="nav-link" data-i18n="partnership">الشراكة</a></li>
+                    <li><a href="#contact" class="nav-link" data-i18n="contact">اتصل بنا</a></li>
+                </ul>
+            </nav>
+
+            <!-- أيقونات المستخدم والسلة -->
+            <div class="header-actions">
+                <button class="icon-btn" id="searchBtn">
+                    <i class="fas fa-search"></i>
+                </button>
+                <button class="icon-btn" id="userBtn">
+                    <i class="fas fa-user"></i>
+                </button>
+                <button class="icon-btn cart-btn" id="cartBtn">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count">0</span>
+                </button>
+                <button class="menu-toggle" id="menuToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- شريط البحث -->
+    <div class="search-overlay" id="searchOverlay">
+        <div class="search-container">
+            <input type="text" placeholder="ابحث عن منتج أو مكون..." class="search-input">
+            <button class="search-close" id="searchClose">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+    </div>
+
+    <!-- القائمة الجانبية للجوال -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-header">
+            <div class="logo">
+                <div class="logo-icon">
+                    <div class="logo-flower"></div>
+                </div>
+                <span class="logo-text">Women</span>
+            </div>
+            <button class="menu-close" id="menuClose">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <nav class="mobile-nav">
+            <a href="#home" class="mobile-nav-link active" data-i18n="home">الرئيسية</a>
+            <a href="#products" class="mobile-nav-link" data-i18n="products">منتجاتنا</a>
+            <a href="#about" class="mobile-nav-link" data-i18n="about">من نحن</a>
+            <a href="#blog" class="mobile-nav-link" data-i18n="blog">النصائح</a>
+            <a href="#partnership" class="mobile-nav-link" data-i18n="partnership">الشراكة</a>
+            <a href="#contact" class="mobile-nav-link" data-i18n="contact">اتصل بنا</a>
+        </nav>
+    </div>
+
+    <!-- القسم الرئيسي -->
+    <main>
+        <!-- قسم الهيرو -->
+        <section class="hero-section" id="home">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <h1 class="hero-title" data-i18n="heroTitle">
+                        جمالك الطبيعي<br>
+                        <span class="highlight">أمانة نعتز بها</span>
+                    </h1>
+                    <p class="hero-description" data-i18n="heroDesc">
+                        اكتشفي عالمًا من الجمال الطبيعي مع منتجاتنا المستوحاة من الطبيعة. 
+                        مزيج مثالي من المكونات الطبيعية والعناية الفائقة لبشرة أكثر صحة وتألقًا.
+                    </p>
+                    <div class="hero-actions">
+                        <button class="btn btn-primary" id="shopNowBtn" data-i18n="shopNow">
+                            تسوق الآن <i class="fas fa-arrow-left"></i>
+                        </button>
+                        <button class="btn btn-secondary" id="learnMoreBtn" data-i18n="learnMore">
+                            اعرف المزيد
+                        </button>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <span class="stat-number">500+</span>
+                            <span class="stat-label" data-i18n="happyCustomers">عميلة سعيدة</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">50+</span>
+                            <span class="stat-label" data-i18n="naturalProducts">منتج طبيعي</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">98%</span>
+                            <span class="stat-label" data-i18n="customerSatisfaction">رضا العملاء</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="product-showcase">
+                        <div class="beauty-model">
+                            <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" alt="نموذج جميل" class="model-img">
+                        </div>
+                        <div class="product-badge natural-badge">
+                            <i class="fas fa-leaf"></i>
+                            <span data-i18n="natural100">طبيعي 100%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم المميزات -->
+        <section class="features-section">
+            <div class="container">
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-truck"></i>
+                        </div>
+                        <h3 data-i18n="fastShipping">شحن سريع</h3>
+                        <p data-i18n="fastShippingDesc">توصيل سريع لجميع أنحاء المغرب خلال 2-3 أيام</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3 data-i18n="qualityGuaranteed">جودة مضمونة</h3>
+                        <p data-i18n="qualityGuaranteedDesc">منتجات طبيعية 100% مع شهادات الجودة</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-headset"></i>
+                        </div>
+                        <h3 data-i18n="instantSupport">دعم فوري</h3>
+                        <p data-i18n="instantSupportDesc">فريق دعم متاح 24/7 لمساعدتك</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-recycle"></i>
+                        </div>
+                        <h3 data-i18n="ecoFriendly">صديق للبيئة</h3>
+                        <p data-i18n="ecoFriendlyDesc">عبوات قابلة لإعادة التدوير</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم الفئات -->
+        <section class="categories-section">
+            <div class="container">
+                <h2 class="section-title" data-i18n="productCategories">فئات المنتجات</h2>
+                <div class="categories-grid">
+                    <div class="category-card" data-category="skincare">
+                        <div class="category-icon">
+                            <i class="fas fa-spa"></i>
+                        </div>
+                        <h3 data-i18n="skincare">العناية بالبشرة</h3>
+                        <p data-i18n="skincareDesc">منتجات طبيعية للعناية اليومية</p>
+                        <span class="category-count">15 منتج</span>
+                    </div>
+                    <div class="category-card" data-category="haircare">
+                        <div class="category-icon">
+                            <i class="fas fa-air-freshener"></i>
+                        </div>
+                        <h3 data-i18n="haircare">العناية بالشعر</h3>
+                        <p data-i18n="haircareDesc">علاجات طبيعية لشعر صحي</p>
+                        <span class="category-count">12 منتج</span>
+                    </div>
+                    <div class="category-card" data-category="bodycare">
+                        <div class="category-icon">
+                            <i class="fas fa-hand-holding-heart"></i>
+                        </div>
+                        <h3 data-i18n="bodycare">العناية بالجسم</h3>
+                        <p data-i18n="bodycareDesc">منتجات ترطيب وتغذية الجسم</p>
+                        <span class="category-count">8 منتج</span>
+                    </div>
+                    <div class="category-card" data-category="aromatherapy">
+                        <div class="category-icon">
+                            <i class="fas fa-wind"></i>
+                        </div>
+                        <h3 data-i18n="aromatherapy">العطور الطبيعية</h3>
+                        <p data-i18n="aromatherapyDesc">عطور نقية من الزيوت الأساسية</p>
+                        <span class="category-count">10 منتج</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم المنتجات -->
+        <section class="products-section" id="products">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title" data-i18n="bestSellers">منتجاتنا الأكثر مبيعاً</h2>
+                    <p class="section-subtitle" data-i18n="bestSellersDesc">اكتشفي أفضل منتجاتنا الطبيعية المدعمة بتجارب العملاء</p>
+                </div>
+
+                <!-- فلاتر المنتجات -->
+                <div class="products-filter">
+                    <button class="filter-btn active" data-filter="all" data-i18n="all">الكل</button>
+                    <button class="filter-btn" data-filter="skincare" data-i18n="skincare">العناية بالبشرة</button>
+                    <button class="filter-btn" data-filter="haircare" data-i18n="haircare">العناية بالشعر</button>
+                    <button class="filter-btn" data-filter="bodycare" data-i18n="bodycare">العناية بالجسم</button>
+                    <button class="filter-btn" data-filter="new" data-i18n="new">منتجات جديدة</button>
+                </div>
+
+                <!-- شبكة المنتجات -->
+                <div class="products-grid" id="productsGrid">
+                    <!-- سيتم إضافة المنتجات ديناميكياً -->
+                </div>
+
+                <!-- زر عرض المزيد -->
+                <div class="load-more-container">
+                    <button class="btn btn-outline" id="loadMoreBtn" data-i18n="loadMore">
+                        عرض المزيد من المنتجات
+                        <i class="fas fa-arrow-down"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم الشراكة -->
+        <section class="partnership-section" id="partnership">
+            <div class="container">
+                <div class="partnership-content">
+                    <div class="partnership-text">
+                        <h2 data-i18n="joinFamily">انضمي إلى عائلة Women</h2>
+                        <p data-i18n="joinFamilyDesc">اصبحي شريكة في نجاحنا واكسبي دخلًا إضافيًا mientras تساعدين الآخرين على اكتشاف جمال الطبيعة</p>
+                        <ul class="partnership-benefits">
+                            <li><i class="fas fa-check"></i> <span data-i18n="commission30">عمولات تصل إلى 30%</span></li>
+                            <li><i class="fas fa-check"></i> <span data-i18n="freeTraining">تدريب وتأهيل مجاني</span></li>
+                            <li><i class="fas fa-check"></i> <span data-i18n="marketingSupport">دعم تسويقي مستمر</span></li>
+                            <li><i class="fas fa-check"></i> <span data-i18n="flexibleWork">مرونة في العمل</span></li>
+                        </ul>
+                        <button class="btn btn-primary" id="joinPartnershipBtn" data-i18n="joinAsPartner">
+                            انضمي كشريكة <i class="fas fa-arrow-left"></i>
+                        </button>
+                    </div>
+                    <div class="partnership-image">
+                        <img src="https://images.unsplash.com/photo-1582213782179-e0d53f98f2ca?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" alt="برنامج الشراكة">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم المدونة -->
+        <section class="blog-section" id="blog">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title" data-i18n="beautyTips">نصائح الجمال الطبيعي</h2>
+                    <p class="section-subtitle" data-i18n="beautyTipsDesc">احدث النصائح والمعلومات عن العناية الطبيعية</p>
+                </div>
+                <div class="blog-grid" id="blogGrid">
+                    <!-- سيتم إضافة المقالات ديناميكياً -->
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم اتصل بنا -->
+        <section class="contact-section" id="contact">
+            <div class="container">
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <h2 data-i18n="contactUs">تواصل معنا</h2>
+                        <p data-i18n="contactUsDesc">نحن هنا لمساعدتك! لا تترددي في التواصل معنا لأي استفسار</p>
+                        
+                        <div class="contact-methods">
+                            <div class="contact-method">
+                                <i class="fas fa-phone"></i>
+                                <div>
+                                    <h4 data-i18n="phone">الهاتف</h4>
+                                    <p>+212 793267572</p>
+                                </div>
+                            </div>
+                            <div class="contact-method">
+                                <i class="fas fa-envelope"></i>
+                                <div>
+                                    <h4 data-i18n="email">البريد الإلكتروني</h4>
+                                    <p>bounifmounir31@gmail.com</p>
+                                </div>
+                            </div>
+                            <div class="contact-method">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <div>
+                                    <h4 data-i18n="address">العنوان</h4>
+                                    <p data-i18n="casablanca">الدار البيضاء، المغرب</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-form">
+                        <form id="contactForm">
+                            <div class="form-group">
+                                <input type="text" placeholder="الاسم الكامل" required data-i18n-placeholder="fullName">
+                            </div>
+                            <div class="form-group">
+                                <input type="email" placeholder="البريد الإلكتروني" required data-i18n-placeholder="email">
+                            </div>
+                            <div class="form-group">
+                                <input type="tel" placeholder="رقم الهاتف" data-i18n-placeholder="phoneNumber">
+                            </div>
+                            <div class="form-group">
+                                <textarea placeholder="رسالتك..." rows="5" required data-i18n-placeholder="yourMessage"></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary" data-i18n="sendMessage">إرسال الرسالة</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- الفوتر -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <div class="logo">
+                            <div class="logo-icon">
+                                <div class="logo-flower"></div>
+                            </div>
+                            <span class="logo-text">Women</span>
+                        </div>
+                    </div>
+                    <p class="footer-description" data-i18n="footerDesc">
+                        نساعدك في رحلتك نحو الجمال الطبيعي مع منتجات طبيعية 100% مصممة خصيصًا لاحتياجاتك.
+                    </p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h3 data-i18n="quickLinks">روابط سريعة</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home" data-i18n="home">الرئيسية</a></li>
+                        <li><a href="#products" data-i18n="products">منتجاتنا</a></li>
+                        <li><a href="#about" data-i18n="about">من نحن</a></li>
+                        <li><a href="#blog" data-i18n="blog">النصائح</a></li>
+                        <li><a href="#partnership" data-i18n="partnership">الشراكة</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3 data-i18n="customerService">خدمة العملاء</h3>
+                    <ul class="footer-links">
+                        <li><a href="#" data-i18n="shipping">الشحن والتوصيل</a></li>
+                        <li><a href="#" data-i18n="returns">الإرجاع والاستبدال</a></li>
+                        <li><a href="#" data-i18n="faq">الأسئلة الشائعة</a></li>
+                        <li><a href="#" data-i18n="privacy">سياسة الخصوصية</a></li>
+                        <li><a href="#" data-i18n="terms">شروط الاستخدام</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3 data-i18n="newsletter">النشرة البريدية</h3>
+                    <p data-i18n="newsletterDesc">اشتركي في نشرتنا البريدية لتصلك أحدث العروض والنصائح</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="بريدك الإلكتروني" required data-i18n-placeholder="email">
+                        <button type="submit" data-i18n="subscribe">اشتراك</button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 Women. جميع الحقوق محفوظة | <span data-i18n="developedBy">تصميم وتطوير: Bounif Mounir</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- السلة الجانبية -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3 data-i18n="shoppingCart">سلة التسوق</h3>
+            <button class="cart-close" id="cartClose">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <!-- عناصر السلة -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span data-i18n="total">المجموع:</span>
+                <span id="cartTotal">0.00 DH</span>
+            </div>
+            <button class="btn btn-primary btn-block" data-i18n="checkout">إتمام الشراء</button>
+        </div>
+    </div>
+
+    <!-- نافذة تسجيل الدخول -->
+    <div class="auth-modal" id="authModal">
+        <div class="auth-content">
+            <button class="auth-close" id="authClose">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="auth-tabs">
+                <button class="auth-tab active" data-tab="login" data-i18n="login">تسجيل الدخول</button>
+                <button class="auth-tab" data-tab="register" data-i18n="register">إنشاء حساب</button>
+            </div>
+            <form class="auth-form active" id="loginForm">
+                <div class="form-group">
+                    <input type="email" placeholder="البريد الإلكتروني" required data-i18n-placeholder="email">
+                </div>
+                <div class="form-group">
+                    <input type="password" placeholder="كلمة المرور" required data-i18n-placeholder="password">
+                </div>
+                <button type="submit" class="btn btn-primary btn-block" data-i18n="login">تسجيل الدخول</button>
+            </form>
+            <form class="auth-form" id="registerForm">
+                <div class="form-group">
+                    <input type="text" placeholder="الاسم الكامل" required data-i18n-placeholder="fullName">
+                </div>
+                <div class="form-group">
+                    <input type="email" placeholder="البريد الإلكتروني" required data-i18n-placeholder="email">
+                </div>
+                <div class="form-group">
+                    <input type="password" placeholder="كلمة المرور" required data-i18n-placeholder="password">
+                </div>
+                <div class="form-group">
+                    <input type="tel" placeholder="رقم الهاتف" data-i18n-placeholder="phoneNumber">
+                </div>
+                <button type="submit" class="btn btn-primary btn-block" data-i18n="createAccount">إنشاء حساب</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- overlay -->
+    <div class="overlay" id="overlay"></div>
+
+    <script src="js/language.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
